@@ -8,7 +8,7 @@ Programa portable para Windows que guía paso a paso la copia de una carpeta (eq
 
 ## Descarga
 
-**https://yanker.github.io/Robocopy-Mtno/** · descarga directa: [`CopiaSegura.zip`](https://yanker.github.io/Robocopy-Mtno/CopiaSegura.zip)
+**https://yanker.github.io/Utils-Robocopy/** · descarga directa: [`CopiaSegura.zip`](https://yanker.github.io/Utils-Robocopy/CopiaSegura.zip)
 
 La web vive en la rama `gh-pages` (se actualiza con `./publicar.ps1`).
 
